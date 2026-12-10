@@ -1,7 +1,7 @@
 {
   "name": "supademo",
   "displayName": "Supademo",
-  "description": "Find, create, edit, organize, share, and analyze Supademo interactive demos and showcases, with repeatable workflow skills and Demo Agent setup where enabled.",
+  "description": "Create, edit, translate, share, and analyze Supademo interactive Demos, Videos, Showcases, Demo Hubs, Route Hubs, and Demo Agents, with workflow skills for sales, onboarding, and Demo upkeep.",
   "author": {
     "name": "Supademo",
     "url": "https://supademo.com"
@@ -25,5 +25,5 @@
     "demo-agents"
   ],
   "icon": "./logo.png",
-  "version": "2.5.0"
+  "version": "2.5.1"
 }

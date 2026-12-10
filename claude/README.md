@@ -1,6 +1,12 @@
 # Supademo for Claude
 
-Create, personalize, organize, and analyze interactive product demos from Claude. This plugin includes 25 workflow skills and a connection to Supademo's hosted MCP server. The skills guide Claude through tasks such as building a prospect showcase, improving demo copy, preparing voiceovers, reviewing translations, and explaining engagement results.
+Work with everything in your Supademo workspace from Claude: interactive Demos, Videos, Showcases, Demo Hubs, Route Hubs, and Demo Agents, along with the themes, folders, and tags that organize them.
+
+Create and edit in plain language. Build a Demo from uploaded screenshots or video, or have Supademo record one in your app with AI. Rewrite steps, hotspots, and chapters, restore earlier versions, translate into other languages, and add voiceovers. Polish Videos with backgrounds, zooms, and captions. Assemble Showcases and Demo Hubs, set up Route Hubs with forms and branching paths, and train and publish Demo Agents on your own content. Apply themes, schedule automations that re-record Demos as your product changes, and create share links and embed codes.
+
+Then see how it all performs: views, engagement, completion, hotspot clicks, leads, and Demo Agent conversations.
+
+This plugin includes 25 workflow skills and a connection to Supademo's hosted MCP server. The skills guide longer jobs such as Demo QA, localization, and prospect Showcases.
 
 ## Install
 
@@ -32,6 +38,7 @@ The plugin references `https://mcp.supademo.com/mcp`, the same endpoint as the S
 Where your workspace has the feature enabled:
 
 - **Demo Agents:** “Set up a Demo Agent with my onboarding demos as knowledge and tell me what is missing before it can be published.”
+- **Route hubs:** “Create a route hub that asks visitors their role and sends each one to the matching demo.”
 - **Themes:** “Apply our brand theme to every demo in the Onboarding folder.”
 - **Automations:** “Create an automation that keeps my onboarding demos up to date, and check which demos it covers.”
 - **Record with AI:** “Record a demo of creating a new project in our app.”

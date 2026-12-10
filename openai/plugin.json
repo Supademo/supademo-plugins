@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "app-6a53f7d79b5c81919a02e9814eb9f070",
-  "description": "Find, create, edit, organize, share, and analyze Supademo interactive demos and showcases, with repeatable workflow skills and Demo Agent setup where enabled.",
+  "description": "Create, edit, translate, share, and analyze Supademo interactive Demos, Videos, Showcases, Demo Hubs, Route Hubs, and Demo Agents, with workflow skills for sales, onboarding, and Demo upkeep.",
   "author": {
     "name": "Supademo",
     "url": "https://supademo.com"
@@ -24,7 +24,7 @@
         "displayName": "Supademo",
         "developerName": "Supademo",
         "shortDescription": "Create and manage demos",
-        "longDescription": "Use Supademo to find, create, edit, organize, share, and analyze interactive product demos and showcases from your connected account. Workflow skills help with demo copy, QA, localization, voiceovers, sales personalization, analytics, and library maintenance. Where enabled, build Demo Agents with accessible knowledge and readiness checks. Workspace roles, plan entitlements, and feature availability apply. Media creation uses uploaded workspace handles; a video becomes one video step rather than an automatic screenshot sequence. Analytics reports describe available measurements and their limits.",
+        "longDescription": "Work with everything in your Supademo workspace from ChatGPT: interactive Demos, Videos, Showcases, Demo Hubs, Route Hubs, and Demo Agents, along with the themes, folders, and tags that organize them.\n\nCreate and edit in plain language. Build a Demo from uploaded screenshots or video, or have Supademo record one in your app with AI. Rewrite steps, hotspots, and chapters, restore earlier versions, translate into other languages, and add voiceovers. Polish Videos with backgrounds, zooms, and captions. Assemble Showcases and Demo Hubs, set up Route Hubs with forms and branching paths, and train and publish Demo Agents on your own content. Apply themes, schedule automations that re-record Demos as your product changes, and create share links and embed codes.\n\nThen see how it all performs: views, engagement, completion, hotspot clicks, leads, and Demo Agent conversations. Workflow skills guide longer jobs such as Demo QA, localization, and prospect Showcases. Some features depend on your Supademo plan and workspace settings.",
         "category": "Business & Operations",
         "capabilities": [
           "Read",
@@ -101,10 +101,10 @@
         "commerce_description": "Connect existing Supademo accounts and use their available features. The plugin does not initiate subscription, upgrade, or credit purchases."
       },
       "publication": {
-        "release_notes": "Version 2.5.0 adds listing details (capabilities and keywords) and gives each workflow skill a display name, short description, and starter prompt. The 25 workflow skills are now shared with the Supademo plugin for Claude. The shared Supademo MCP catalog has 228 tools; the MCP endpoint and OAuth configuration are unchanged.",
+        "release_notes": "Version 2.5.1 rewrites the listing description and the README introduction to describe what the plugin can do today, covering every item type. The skills, the 228 tools in the shared Supademo MCP catalog, the MCP endpoint, and the OAuth configuration are unchanged.",
         "countries": []
       }
     }
   },
-  "version": "2.5.0"
+  "version": "2.5.1"
 }

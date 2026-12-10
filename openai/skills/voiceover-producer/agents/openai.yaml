@@ -1,0 +1,11 @@
+interface:
+  display_name: "Voiceover Producer"
+  short_description: "Write and generate voiceovers for a demo"
+  default_prompt: "Write a voiceover script for each step of my onboarding demo and generate it in a warm, clear voice."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "supademo"
+      description: "Supademo demos, showcases, analytics, and Demo Agents"
+      transport: "streamable_http"
+      url: "https://mcp.supademo.com/mcp"

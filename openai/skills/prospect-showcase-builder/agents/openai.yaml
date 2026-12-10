@@ -1,0 +1,11 @@
+interface:
+  display_name: "Prospect Showcase Builder"
+  short_description: "Build a personalized showcase for one account"
+  default_prompt: "Build a showcase for Acme with our onboarding and analytics demos, a short intro, and a trackable link."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "supademo"
+      description: "Supademo demos, showcases, analytics, and Demo Agents"
+      transport: "streamable_http"
+      url: "https://mcp.supademo.com/mcp"

@@ -1,0 +1,11 @@
+interface:
+  display_name: "Weekly Performance Digest"
+  short_description: "Summarize this week's top demos for your team"
+  default_prompt: "Prepare this week's demo digest: top demos, views, completion, CTA clicks, and biggest movers."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "supademo"
+      description: "Supademo demos, showcases, analytics, and Demo Agents"
+      transport: "streamable_http"
+      url: "https://mcp.supademo.com/mcp"

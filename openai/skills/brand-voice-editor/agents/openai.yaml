@@ -1,0 +1,11 @@
+interface:
+  display_name: "Brand Voice Editor"
+  short_description: "Align demo copy with your brand voice"
+  default_prompt: "Review my latest demo's annotations, hotspots, and CTAs against our brand voice and propose revisions."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "supademo"
+      description: "Supademo demos, showcases, analytics, and Demo Agents"
+      transport: "streamable_http"
+      url: "https://mcp.supademo.com/mcp"

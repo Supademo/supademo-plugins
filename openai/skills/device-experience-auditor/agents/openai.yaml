@@ -1,0 +1,11 @@
+interface:
+  display_name: "Device Experience Auditor"
+  short_description: "Review OS, browser, and country view shares"
+  default_prompt: "Show how my demos are viewed by OS, browser, and country, and list the demos worth checking on mobile."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "supademo"
+      description: "Supademo demos, showcases, analytics, and Demo Agents"
+      transport: "streamable_http"
+      url: "https://mcp.supademo.com/mcp"

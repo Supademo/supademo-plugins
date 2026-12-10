@@ -1,0 +1,11 @@
+interface:
+  display_name: "Persona Script Adapter"
+  short_description: "Adapt a demo's narrative to a buyer persona"
+  default_prompt: "Adapt my product tour's copy for an IT admin persona while keeping the same click path."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "supademo"
+      description: "Supademo demos, showcases, analytics, and Demo Agents"
+      transport: "streamable_http"
+      url: "https://mcp.supademo.com/mcp"

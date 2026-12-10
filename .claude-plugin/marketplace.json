@@ -1,0 +1,11 @@
+{
+  "name": "supademo-plugins",
+  "owner": { "name": "Supademo" },
+  "description": "Supademo plugins for creating, personalizing, organizing, and analyzing interactive product demos.",
+  "plugins": [
+    {
+      "name": "supademo",
+      "source": "./claude"
+    }
+  ]
+}

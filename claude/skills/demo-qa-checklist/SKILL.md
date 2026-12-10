@@ -14,7 +14,7 @@ Catch the embarrassing stuff before a prospect does. Runs a repeatable QA pass a
 
 ## Workflow
 
-Pull the full demo with `get_demo`, then walk every step in order and check:
+Pull the full demo with `get_demo` and `include: ["hotspots", "buttons", "formFields", "links", "cta", "audio"]`, then walk every step in order and check:
 
 1. **Copy quality** — typos, grammar, double spaces, inconsistent capitalization across steps, placeholder text ("Lorem", "TODO", "test").
 2. **Flow coherence** — steps tell one continuous story; no orphan steps that jump context. Suggest `reorder_steps` if the sequence reads out of order.

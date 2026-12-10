@@ -1,0 +1,11 @@
+interface:
+  display_name: "Demo Agent Builder"
+  short_description: "Set up a Demo Agent and check that it is ready"
+  default_prompt: "Set up a Demo Agent with my onboarding demos as knowledge, check its readiness, and tell me what is missing."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "supademo"
+      description: "Supademo demos, showcases, analytics, and Demo Agents"
+      transport: "streamable_http"
+      url: "https://mcp.supademo.com/mcp"

@@ -15,7 +15,7 @@ The release notes say "redesigned settings page." This skill answers the questio
 ## Workflow
 
 1. **Decompose the changes.** For each item, note the affected surface (screen/flow), the change type (rename, redesign, move, remove, add), and whether it's shipped or upcoming.
-2. **Sweep the library.** `list_demos` with `list_folders`/`list_tags` to narrow by product area, then `get_demo` on candidates. Match on step copy mentioning the feature, chapter titles, and captures of the affected screens.
+2. **Sweep the library.** `list_demos` with `list_folders`/`list_tags` to narrow by product area, then `get_demo` on candidates. Match on step copy mentioning the feature and on chapter titles in its outline, and on captures of the affected screens with `include: ["steps"]`.
 3. **Build the impact matrix:**
    | Change | Demo | Steps affected | Severity | When |
    Severity: **breaking** (demo now shows wrong/missing UI), **cosmetic** (looks dated, still accurate), **copy-only** (terminology drift).

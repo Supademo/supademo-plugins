@@ -1,0 +1,11 @@
+interface:
+  display_name: "Demo QA Checklist"
+  short_description: "Check a demo for issues before it goes live"
+  default_prompt: "Run a pre-publish QA pass on my latest demo: typos, flow order, hotspots, links, and chapters."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "supademo"
+      description: "Supademo demos, showcases, analytics, and Demo Agents"
+      transport: "streamable_http"
+      url: "https://mcp.supademo.com/mcp"

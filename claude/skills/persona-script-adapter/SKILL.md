@@ -14,7 +14,7 @@ The clicks stay the same; the story changes. One captured flow becomes three per
 
 ## Workflow
 
-1. **Load the source.** `get_demo` — the full step sequence and current copy.
+1. **Load the source.** `get_demo` with `include: ["hotspots", "buttons", "cta"]` — the full step sequence and current copy.
 2. **Interrogate the persona.** If the brief is thin, ask: What does this person get fired for? What number are they trying to move? Who do they have to convince internally? Their answers drive every rewrite.
 3. **Rewrite the narrative, step by step:**
    - **Same screens, different emphasis** — an admin sees "granular permissions"; an exec sees "nothing leaks, no tickets"
@@ -23,7 +23,7 @@ The clicks stay the same; the story changes. One captured flow becomes three per
    - **Rewrite the CTA** — "Start free trial" for practitioners; "See the 2-min overview" for execs who won't sign up
 4. **Prepare the adaptation** as Step | Original | {Persona} version. Return it for a drafting request, or apply it to the requested variant when those edits are already authorized.
 5. **Create the variant.** `duplicate_demo` (never edit the source), then `update_steps` / `update_hotspots` on the copy. Name it clearly: "{Demo} — {Persona}". Resolve or create tag IDs with `list_tags`/`create_tags`, then use `add_demo_tags` for findability.
-6. **Optional:** persona-matched voiceover via `generate_voiceovers`.
+6. **Optional:** persona-matched voiceover via `create_voiceovers`.
 
 ## Guardrails
 

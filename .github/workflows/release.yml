@@ -1,0 +1,44 @@
+name: Release
+
+# ? Copied here from Supademo's main repo on every sync; edit it there, not here.
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    name: Release the plugins
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      # ? Full history and tags, to compare openai/ with the last release.
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+
+      - name: Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version=$(jq -r .version openai/plugin.json)
+          if git rev-parse -q --verify "refs/tags/v$version" > /dev/null; then
+            echo "v$version is already released."
+            exit 0
+          fi
+          zip="supademo-openai-$version.zip"
+          (cd openai && zip -r -X "../$zip" .)
+          # Every release rewrites the shared version in openai/plugin.json, so it alone doesn't need an upload.
+          previous=$(git describe --tags --match 'v*' --abbrev=0 2>/dev/null || true)
+          if [ -n "$previous" ] && git diff --quiet "$previous" HEAD -- openai ':(exclude)openai/plugin.json' \
+            && [ "$(git show "$previous:openai/plugin.json" | jq -S 'del(.version)')" = "$(jq -S 'del(.version)' openai/plugin.json)" ]; then
+            openai="The OpenAI package is unchanged since $previous, so no upload is needed."
+          else
+            openai="The OpenAI package changed in this release, so upload it."
+          fi
+          gh release create "v$version" "$zip" --target "$GITHUB_SHA" --title "v$version" --notes "Claude: the Claude directory reads claude/ from main on its own. Until auto-publish is on, this version may still need a click on Publish in the Claude portal.
+
+          OpenAI: updates only by a manual upload of the attached $zip at https://platform.openai.com/plugins. $openai"

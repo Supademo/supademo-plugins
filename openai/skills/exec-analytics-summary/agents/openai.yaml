@@ -1,0 +1,11 @@
+interface:
+  display_name: "Exec Analytics Summary"
+  short_description: "Turn demo analytics into a leadership summary"
+  default_prompt: "Summarize last quarter's demo performance for our leadership team with one clear recommendation."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "supademo"
+      description: "Supademo demos, showcases, analytics, and Demo Agents"
+      transport: "streamable_http"
+      url: "https://mcp.supademo.com/mcp"

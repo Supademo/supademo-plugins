@@ -15,7 +15,7 @@ Machine translation gets you 90% there. This skill finds the 10% that embarrasse
 
 ## Workflow
 
-1. **Load both versions.** `get_demo` for the source, `list_demo_translations` with `targetLanguage` for full translated strings and entity IDs; without it, the tool returns language summaries.
+1. **Load both versions.** `get_demo` with `include: ["hotspots", "buttons", "formFields", "cta"]` for the source, `list_demo_translations` with `targetLanguage` for full translated strings and entity IDs; without it, the tool returns language summaries.
 2. **Run the checks, step by step:**
    - **Glossary violations** — product and feature names that got translated when they shouldn't be
    - **Truncation risk** — translated CTAs and hotspot copy significantly longer than source (German +30% is normal; flag anything that will overflow a button)

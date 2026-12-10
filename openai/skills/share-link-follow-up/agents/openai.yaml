@@ -1,0 +1,11 @@
+interface:
+  display_name: "Share Link Follow-up"
+  short_description: "Draft a follow-up from viewer engagement"
+  default_prompt: "Draft a follow-up to Acme based on how their team engaged with the showcase I sent last week."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "supademo"
+      description: "Supademo demos, showcases, analytics, and Demo Agents"
+      transport: "streamable_http"
+      url: "https://mcp.supademo.com/mcp"

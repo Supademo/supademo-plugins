@@ -1,38 +1,28 @@
 # Supademo plugins
 
-Provider plugin bundles for creating, personalizing, organizing, and analyzing interactive product demos with Supademo.
+Plugins for creating, personalizing, organizing, and analyzing interactive product demos with Supademo.
 
-## Claude
+This repository is generated from Supademo's main repository on every plugin release. Do not edit it by hand: changes made here are overwritten by the next release.
 
-The [Supademo Claude plugin](claude/README.md) includes 25 workflow skills and a reference to the existing Supademo MCP connector at `https://mcp.supademo.com/mcp`. Connect your Supademo account to use the tools available to your workspace role and plan.
+## Packages
+
+| Folder | Package |
+| --- | --- |
+| [`claude/`](claude/README.md) | The Supademo plugin for Claude: 25 workflow skills and the Supademo MCP connector at `https://mcp.supademo.com/mcp`. |
+| [`openai/`](openai/README.md) | The Supademo plugin for ChatGPT and Codex: the same skills, the OpenAI manifest, and its icons. |
+
+## Install in Claude Code
 
 ```text
-claude/
-  .claude-plugin/plugin.json
-  .mcp.json
-  README.md
-  LICENSE
-  skills/
+/plugin install supademo --marketplace Supademo/supademo-plugins
 ```
 
 See the [Claude README](claude/README.md) for account setup, the included workflows, data handling, and support.
 
-## Directory submission source
+## Releases
 
-Use these source settings for the Claude plugin bundle:
-
-- Repository: `https://github.com/Supademo/supademo-plugins`
-- Plugin path: `claude`
-- Branch: `main`
-- Plugin name: `supademo`
-- Initial bundle version: `1.0.0`
-
-The bundle is prepared for Claude directory submission. The source repository is public; directory review and publication are separate steps.
-
-## Package updates
-
-This repository holds exported provider bundles. Keep each provider's package in its own folder and update the complete export together for each release. Version the Claude bundle in `claude/.claude-plugin/plugin.json`.
+Each release has the OpenAI plugin ZIP, built from `openai/`, attached.
 
 ## License
 
-The distributable plugin files are available under the [MIT License](LICENSE). Access to the Supademo service is governed by its [terms](https://supademo.com/terms).
+The plugin files are available under the [MIT License](LICENSE). Access to the Supademo service is governed by its [terms](https://supademo.com/terms).

@@ -1,0 +1,11 @@
+interface:
+  display_name: "Trackable Link Generator"
+  short_description: "Create trackable share links for prospects"
+  default_prompt: "Create trackable links to my product tour for Acme, Globex, and Initech, with clear labels."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "supademo"
+      description: "Supademo demos, showcases, analytics, and Demo Agents"
+      transport: "streamable_http"
+      url: "https://mcp.supademo.com/mcp"

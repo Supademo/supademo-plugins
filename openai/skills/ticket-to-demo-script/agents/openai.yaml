@@ -1,0 +1,11 @@
+interface:
+  display_name: "Ticket to Demo Script"
+  short_description: "Turn a ticket or PRD into a demo script"
+  default_prompt: "Turn this feature ticket into a demo script with a click path, step copy, and chapter breaks."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "supademo"
+      description: "Supademo demos, showcases, analytics, and Demo Agents"
+      transport: "streamable_http"
+      url: "https://mcp.supademo.com/mcp"

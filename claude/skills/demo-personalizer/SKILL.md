@@ -14,7 +14,7 @@ description: Injects dynamic variables ({{name}}, {{company}}) into the right pl
 
 ## Workflow
 
-1. **Sweep the demo.** `get_demo` — collect the title, every step annotation, hotspot copy, chapter titles, and CTA labels.
+1. **Sweep the demo.** `get_demo` with `include: ["hotspots", "buttons", "cta"]` — collect the title, every step annotation, hotspot copy, chapter titles, and CTA labels.
 2. **Pick insertion points that earn it.** Personalization works at moments of attention, not everywhere:
    - **Demo title** — "How {{company}} automates onboarding" (via `update_demo_settings`)
    - **Step 1 hook** — the first line they read; naming them here sets the frame

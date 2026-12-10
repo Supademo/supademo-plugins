@@ -1,0 +1,11 @@
+interface:
+  display_name: "Workspace Librarian"
+  short_description: "Tidy names, tags, and folders in your workspace"
+  default_prompt: "Audit my workspace for naming, tags, folders, duplicates, and old drafts, and propose a cleanup plan."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "supademo"
+      description: "Supademo demos, showcases, analytics, and Demo Agents"
+      transport: "streamable_http"
+      url: "https://mcp.supademo.com/mcp"

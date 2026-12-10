@@ -1,0 +1,11 @@
+interface:
+  display_name: "Demo Localizer"
+  short_description: "Translate a demo and manage its languages"
+  default_prompt: "Translate my onboarding demo into Spanish and German, keeping product names untranslated."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "supademo"
+      description: "Supademo demos, showcases, analytics, and Demo Agents"
+      transport: "streamable_http"
+      url: "https://mcp.supademo.com/mcp"

@@ -1,0 +1,11 @@
+interface:
+  display_name: "Chapter and Pacing Organizer"
+  short_description: "Add chapters and tighten pacing in long demos"
+  default_prompt: "Split my longest demo into chapters and suggest steps to trim so viewers reach the key moments faster."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "supademo"
+      description: "Supademo demos, showcases, analytics, and Demo Agents"
+      transport: "streamable_http"
+      url: "https://mcp.supademo.com/mcp"

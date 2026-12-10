@@ -1,0 +1,11 @@
+interface:
+  display_name: "Staleness Triage"
+  short_description: "Rank demos by how urgently they need a refresh"
+  default_prompt: "Sort my demo library into refresh now, refresh soon, and archive using traffic, age, and performance."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "supademo"
+      description: "Supademo demos, showcases, analytics, and Demo Agents"
+      transport: "streamable_http"
+      url: "https://mcp.supademo.com/mcp"

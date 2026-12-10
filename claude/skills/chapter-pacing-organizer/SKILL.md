@@ -14,7 +14,7 @@ Long demos lose viewers. This skill breaks a demo into skimmable chapters and tr
 
 ## Workflow
 
-1. **Read the demo end-to-end.** `get_demo` — map each step to the task it belongs to (e.g., steps 1–4 = "Connect your account", 5–9 = "Build your first report").
+1. **Read the demo end-to-end.** `get_demo` without `include` returns the outline: each step's text, hotspot text and existing chapters. Also read `include: ["steps"]` to compare each step's screen. Map each step to the task it belongs to (e.g., steps 1–4 = "Connect your account", 5–9 = "Build your first report").
 2. **Propose chapter breaks.** Chapters should follow task boundaries, not arbitrary step counts. 3–6 chapters is the sweet spot. Present:
    | Chapter | Steps | Title |
 3. **Spot pacing problems.**
@@ -27,7 +27,7 @@ Long demos lose viewers. This skill breaks a demo into skimmable chapters and tr
 ## Guardrails
 
 - Identify exact step IDs before deletion and keep the change within the requested scope.
-- If the demo has voiceovers, warn that reordering may break narrative continuity — voiceover scripts may need regeneration (`generate_voiceovers`).
+- If the demo has voiceovers, warn that reordering may break narrative continuity — voiceover scripts may need regeneration (`create_voiceovers`).
 - Check `get_demo_hotspot_performance` first if available: don't cut steps that are actually engaging viewers.
 
 ## Supademo tool conventions

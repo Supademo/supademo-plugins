@@ -1,0 +1,11 @@
+interface:
+  display_name: "Feature Launch Demo Updater"
+  short_description: "Update the demos a feature launch affects"
+  default_prompt: "Our new reporting dashboard just shipped. Find the demos it affects and draft the copy updates."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "supademo"
+      description: "Supademo demos, showcases, analytics, and Demo Agents"
+      transport: "streamable_http"
+      url: "https://mcp.supademo.com/mcp"

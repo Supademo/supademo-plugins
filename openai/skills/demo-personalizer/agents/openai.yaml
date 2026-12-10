@@ -1,0 +1,11 @@
+interface:
+  display_name: "Demo Personalizer"
+  short_description: "Add prospect variables with fallbacks to a demo"
+  default_prompt: "Personalize my product tour with name and company variables, with fallbacks, and give me a link for Acme."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "supademo"
+      description: "Supademo demos, showcases, analytics, and Demo Agents"
+      transport: "streamable_http"
+      url: "https://mcp.supademo.com/mcp"

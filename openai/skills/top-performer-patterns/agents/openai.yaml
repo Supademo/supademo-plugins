@@ -1,0 +1,11 @@
+interface:
+  display_name: "Top Performer Patterns"
+  short_description: "Learn what your best demos have in common"
+  default_prompt: "Compare my top-performing demos and write a playbook of the patterns new demos should follow."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "supademo"
+      description: "Supademo demos, showcases, analytics, and Demo Agents"
+      transport: "streamable_http"
+      url: "https://mcp.supademo.com/mcp"

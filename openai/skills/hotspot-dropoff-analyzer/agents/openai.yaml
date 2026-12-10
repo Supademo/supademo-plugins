@@ -1,0 +1,11 @@
+interface:
+  display_name: "Hotspot Drop-off Analyzer"
+  short_description: "Find where viewers lose interest in a demo"
+  default_prompt: "My onboarding demo gets traffic but few completions. Find the steps and hotspots that likely cause friction."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "supademo"
+      description: "Supademo demos, showcases, analytics, and Demo Agents"
+      transport: "streamable_http"
+      url: "https://mcp.supademo.com/mcp"

@@ -1,0 +1,11 @@
+interface:
+  display_name: "Supademo Onboarding"
+  short_description: "Connect your account and find your workspace"
+  default_prompt: "Connect my Supademo account, list my workspaces, and show the demos I can access."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "supademo"
+      description: "Supademo demos, showcases, analytics, and Demo Agents"
+      transport: "streamable_http"
+      url: "https://mcp.supademo.com/mcp"

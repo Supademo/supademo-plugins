@@ -1,0 +1,11 @@
+interface:
+  display_name: "Video to Demo Converter"
+  short_description: "Build a demo from an uploaded video"
+  default_prompt: "Turn my uploaded product walkthrough video into a demo with step copy, hotspots, and chapters."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "supademo"
+      description: "Supademo demos, showcases, analytics, and Demo Agents"
+      transport: "streamable_http"
+      url: "https://mcp.supademo.com/mcp"

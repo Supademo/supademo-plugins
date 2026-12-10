@@ -15,7 +15,7 @@ Your best demos already know what converts. This skill writes it down.
 ## Workflow
 
 1. **Identify the winners.** `get_top_performing_demos` supports server-side ranking by views, uniqueViews, or engagement. For completion or CTA engagement, fetch all relevant pages first, then sort the returned fields client-side, excluding null metrics and noting sample sizes. The returned population excludes showcases and unshared demos; do not call it the entire library.
-2. **Dissect each.** `get_demo` per winner, plus `get_demo_hotspot_performance` for where viewers engage hardest. Record:
+2. **Dissect each.** `get_demo` per winner with `include: ["buttons", "cta"]`, plus `get_demo_hotspot_performance` for where viewers engage hardest. Record:
    - Total steps and estimated watch time
    - What step 1 shows — product outcome, problem statement, or UI tour?
    - Where the "aha" screen lands (step number)

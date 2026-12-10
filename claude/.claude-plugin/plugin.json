@@ -1,12 +1,29 @@
 {
   "name": "supademo",
-  "version": "1.0.0",
-  "description": "Create, personalize, organize, and analyze interactive product demos with 25 Supademo workflow skills and your connected Supademo account.",
+  "displayName": "Supademo",
+  "description": "Find, create, edit, organize, share, and analyze Supademo interactive demos and showcases, with repeatable workflow skills and Demo Agent setup where enabled.",
   "author": {
     "name": "Supademo",
     "url": "https://supademo.com"
   },
   "homepage": "https://supademo.com",
+  "repository": "https://github.com/Supademo/supademo-plugins",
+  "documentationUrl": "https://docs.supademo.com/customize/mcp-server",
+  "supportUrl": "https://supademo.com/help",
+  "privacyPolicyUrl": "https://supademo.com/privacy-policy",
+  "termsOfServiceUrl": "https://supademo.com/terms",
   "license": "MIT",
-  "keywords": ["supademo", "product-demos", "sales", "onboarding", "analytics"]
+  "keywords": [
+    "supademo",
+    "product-demos",
+    "interactive-demos",
+    "showcases",
+    "sales",
+    "sales-enablement",
+    "onboarding",
+    "analytics",
+    "demo-agents"
+  ],
+  "icon": "./logo.png",
+  "version": "2.5.0"
 }

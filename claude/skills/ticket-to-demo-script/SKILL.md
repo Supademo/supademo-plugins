@@ -27,7 +27,7 @@ From "PROJ-142: Implement bulk CSV export" to a capture-ready demo script in one
 3. **Write per-step copy.** Annotation (≤25 words, labels the action) and optional voiceover line (spoken register) for each step. Lead step 1 with the outcome, not the feature name.
 4. **Suggest structure.** Chapter breaks if 10+ steps; where the CTA lands; tags to apply.
 5. **Hand off for capture.** A human records the flow in Supademo.
-6. **Build after capture.** Once steps exist, apply the script with `update_steps`. Create new chapter steps with `create_steps` using `type: "chapter"`, `chapterType: "Link"`, the title in `chapter.heading`, and the planned 1-based `position`; use `update_chapters` only to edit existing chapter step IDs. Apply hotspot CTAs with `update_hotspots` and optionally `generate_voiceovers`.
+6. **Build after capture.** Once steps exist, apply the script with `update_steps`. Create new chapter steps with `create_steps` using `type: "chapter"`, `chapterType: "Link"`, the title in `chapter.heading`, and the planned 1-based `position`; use `update_chapters` only to edit existing chapter step IDs. Apply hotspot CTAs with `update_hotspots` and optionally `create_voiceovers`, which makes the audio in the background.
 
 ## Guardrails
 

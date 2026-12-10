@@ -1,0 +1,11 @@
+interface:
+  display_name: "Deal Stage Demo Matcher"
+  short_description: "Pick the right demo for a prospect's deal stage"
+  default_prompt: "Which demo should I send a finance buyer in the evaluation stage, and what should the message say?"
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "supademo"
+      description: "Supademo demos, showcases, analytics, and Demo Agents"
+      transport: "streamable_http"
+      url: "https://mcp.supademo.com/mcp"

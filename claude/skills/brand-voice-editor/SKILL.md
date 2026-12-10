@@ -15,7 +15,7 @@ Rewrite the copy inside a Supademo demo so every step, hotspot, and CTA sounds l
 ## Workflow
 
 1. **Collect the voice reference.** Ask the user for their style guide or example copy if none was provided. Extract concrete rules: tone (e.g., "confident, not hypey"), banned words, product terminology (e.g., "Showcase" not "playlist"), sentence length, capitalization conventions.
-2. **Load the demo.** Use `list_demos` to find the target demo, then `get_demo` to pull every step's annotation text, hotspot copy, and button/CTA labels.
+2. **Load the demo.** Use `list_demos` to find the target demo, then `get_demo` with `include: ["hotspots", "buttons", "cta"]` to pull every step's annotation text, hotspot copy, and button/CTA labels.
 3. **Audit before editing.** Produce a before/after table for every proposed change:
    | Step | Current copy | Proposed copy | Rule applied |
    Never rewrite copy that already complies — flag it as "on-brand, no change."

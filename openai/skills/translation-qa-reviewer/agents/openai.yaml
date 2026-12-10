@@ -1,0 +1,11 @@
+interface:
+  display_name: "Translation QA Reviewer"
+  short_description: "Review a demo's translations string by string"
+  default_prompt: "Review the French translation of my onboarding demo against our glossary and fix any errors."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "supademo"
+      description: "Supademo demos, showcases, analytics, and Demo Agents"
+      transport: "streamable_http"
+      url: "https://mcp.supademo.com/mcp"

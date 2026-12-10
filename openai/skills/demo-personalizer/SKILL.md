@@ -25,7 +25,7 @@ description: Injects dynamic variables ({{name}}, {{company}}) into the right pl
 4. **Prepare the plan** — Location | Current copy | Personalized copy | Fallback render. Return it for a planning request; carry out edits already authorized by the user without repeating approval.
 5. **Apply.** `update_steps` for annotations, `update_hotspots` for hotspot copy, `update_chapters` for chapter titles and chapter-button CTA labels, `update_demo_settings` for the title.
 6. **Wire the data source.**
-   - **Outbound / 1:1** — query params on per-prospect links from `trackable-link-generator` (`?v_company=Acme`); at scale, the email tool's merge fields fill the URL (`?v_company={{account.name}}`; URL-encode rendered values)
+   - **Outbound / 1:1** — query params on per-prospect links from `trackable-link-generator` (`?v_company=Acme`); at scale, the email tool's merge fields fill the URL (`?v_company={{account_name}}`; URL-encode rendered values)
    - **Inbound / gated** — map lead-capture form fields to the same variables
 7. **Test both states.** Use the returned canonical or trackable URL. Created link variables use unprefixed keys such as `company`; URL overrides use the `v_` prefix. View once with values populated and once bare, confirming the personalized and fallback renders both read cleanly.
 

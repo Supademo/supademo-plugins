@@ -8,17 +8,14 @@ Then see how it all performs: views, engagement, completion, hotspot clicks, lea
 
 This plugin includes 25 workflow skills and a connection to Supademo's hosted MCP server. The skills guide longer jobs such as Demo QA, localization, and prospect Showcases.
 
-## Install
-
-Add the Supademo plugin from the plugin directory in ChatGPT or Codex.
-
 ## Connect your account
 
-1. When ChatGPT or Codex asks you to connect **Supademo**, sign in to your Supademo account and approve the connection through the sign-in flow.
-2. In a shared ChatGPT workspace, an admin may need to enable the plugin first; each member then connects their own account.
-3. Start a new conversation and describe what you want to accomplish. If you have several workspaces, name the one to use.
+1. Add the Supademo plugin from the plugin directory in ChatGPT or Codex.
+2. When ChatGPT or Codex asks you to connect **Supademo**, sign in to your Supademo account and approve the connection through the sign-in flow.
+3. In a shared ChatGPT workspace, an admin may need to enable the plugin first; each member then connects their own account.
+4. Start a new conversation and describe what you want to accomplish. If you have several workspaces, name the one to use.
 
-The plugin connects to `https://mcp.supademo.com/mcp`. Installing skills does not sign you in or grant additional Supademo permissions. Never paste an access token into a conversation.
+The plugin connects to `https://mcp.supademo.com/mcp`. Adding the plugin does not sign you in or grant additional Supademo permissions. Never paste an access token into a conversation.
 
 ## Try a workflow
 

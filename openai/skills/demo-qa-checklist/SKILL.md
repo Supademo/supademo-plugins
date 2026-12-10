@@ -32,7 +32,7 @@ A checklist per demo:
 ```
 ✅ Copy quality — clean
 ⚠️ Flow — step 7 references "the dashboard we just saw" but dashboard is step 9
-❌ Links — step 12 CTA points to staging.acme.com
+❌ Links — step 12 CTA points to a staging address
 ```
 
 For a QA-only request, return findings. When fixes are requested or already approved, use `update_steps`, `update_hotspots`, `reorder_steps`, and `update_chapters` within that scope. Publication with `publish_demo` requires publication to be part of the user’s request. A metadata check alone does not prove hotspot placement, link reachability, or audio playback; mark those checks unverified until observed.

@@ -8,21 +8,14 @@ Then see how it all performs: views, engagement, completion, hotspot clicks, lea
 
 This plugin includes 25 workflow skills and a connection to Supademo's hosted MCP server. The skills guide longer jobs such as Demo QA, localization, and prospect Showcases.
 
-## Install
-
-Add the Supademo plugin from Claude's plugin directory. In Claude Code, install it from the Supademo marketplace:
-
-```text
-/plugin install supademo --marketplace Supademo/supademo-plugins
-```
-
 ## Connect your account
 
-1. Open the plugin's **Connectors** tab and add or connect **Supademo**. Sign in to your Supademo account and approve the connection through the sign-in flow.
-2. On Team and Enterprise plans, your organization owner may need to add the connector first; each member then connects their own account.
-3. Start a new conversation and describe what you want to accomplish. If you have several workspaces, name the one to use.
+1. Add the Supademo plugin from Claude's plugin directory.
+2. Open the plugin's **Connectors** tab and add or connect **Supademo**. Sign in to your Supademo account and approve the connection through the sign-in flow.
+3. On Team and Enterprise plans, your organization owner may need to add the connector first; each member then connects their own account.
+4. Start a new conversation and describe what you want to accomplish. If you have several workspaces, name the one to use.
 
-The plugin references `https://mcp.supademo.com/mcp`, the same endpoint as the Supademo connector. If that connector is already connected, use the existing connection. Installing skills does not sign you in or grant additional Supademo permissions. Never paste an access token into a conversation.
+The plugin references `https://mcp.supademo.com/mcp`, the same endpoint as the Supademo connector. If that connector is already connected, use the existing connection. Adding the plugin does not sign you in or grant additional Supademo permissions. Never paste an access token into a conversation.
 
 ## Try a workflow
 

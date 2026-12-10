@@ -101,10 +101,10 @@
         "commerce_description": "Connect existing Supademo accounts and use their available features. The plugin does not initiate subscription, upgrade, or credit purchases."
       },
       "publication": {
-        "release_notes": "Version 2.5.1 rewrites the listing description and the README introduction to describe what the plugin can do today, covering every item type. The skills, the 228 tools in the shared Supademo MCP catalog, the MCP endpoint, and the OAuth configuration are unchanged.",
+        "release_notes": "Version 2.5.2 rewords three workflow skills and the README's setup steps. The 228 tools in the shared Supademo MCP catalog, the MCP endpoint, and the OAuth configuration are unchanged.",
         "countries": []
       }
     }
   },
-  "version": "2.5.1"
+  "version": "2.5.2"
 }
